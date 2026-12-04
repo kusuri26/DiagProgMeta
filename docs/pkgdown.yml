@@ -2,7 +2,7 @@ pandoc: '3.10'
 pkgdown: 2.2.1
 pkgdown_sha: ~
 articles: {}
-last_built: 2026-12-04T00:12Z
+last_built: 2026-12-04T00:22Z
 urls:
   reference: https://https://kusuri26.github.io/DiagProgMeta/reference
   article: https://https://kusuri26.github.io/DiagProgMeta/articles

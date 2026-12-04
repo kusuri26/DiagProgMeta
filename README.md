@@ -34,11 +34,11 @@
 <!-- [![R-CMD-check](https://github.com/mephas/tteICE/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/mephas/tteICE/actions/workflows/R-CMD-check.yaml) -->
 
 [![CRAN
-status](https://www.r-pkg.org/badges/version/tteICE)](https://cran.r-project.org/package=tteICE)
+status](https://www.r-pkg.org/badges/version/DiagProgMeta)](https://cran.r-project.org/package=DiagProgMeta)
 [![CRAN downloads
-total](https://cranlogs.r-pkg.org/badges/grand-total/tteICE)](https://cran.r-project.org/package=tteICE)
+total](https://cranlogs.r-pkg.org/badges/grand-total/DiagProgMeta)](https://cran.r-project.org/package=DiagProgMeta)
 [![CRAN downloads last
-month](https://cranlogs.r-pkg.org/badges/last-month/tteICE)](https://cran.r-project.org/package=tteICE)
+month](https://cranlogs.r-pkg.org/badges/last-month/DiagProgMeta)](https://cran.r-project.org/package=DiagProgMeta)
 
 <!-- badges: end -->
 

@@ -241,11 +241,82 @@ time-dependent summary receiver operating characteristics.
 <span class="r-in"><span>  time.med <span class="op">=</span> <span class="va">mct_mo</span>, n1.med <span class="op">=</span> <span class="va">n1</span>, n0.med <span class="op">=</span> <span class="va">n0</span>, s1.med <span class="op">=</span> <span class="va">s1_mct</span>, s0.med <span class="op">=</span> <span class="va">s0_mct</span>,</span></span>
 <span class="r-in"><span>  data.mct <span class="op">=</span> <span class="va">Ki67_MCT</span></span></span>
 <span class="r-in"><span><span class="op">)</span></span></span>
-<span class="r-err co"><span class="r-pr">#&gt;</span> <span class="error">Error in tsroc(time.points = c(24, 36, 60), study.os = study, time.os = t,     n1.os = n1, n0.os = n0, s1.os = s1, s0.os = s0, data.os = Ki67_OS,     study.lnhr = study, lnhr = lnHR, var.lnHR = v.lnHR, data.lnhr = Ki67_HR,     time.med = mct_mo, n1.med = n1, n0.med = n0, s1.med = s1_mct,     s0.med = s0_mct, data.mct = Ki67_MCT):</span> could not find function "tsroc"</span>
 <span class="r-in"><span><span class="va">fit</span></span></span>
-<span class="r-err co"><span class="r-pr">#&gt;</span> <span class="error">Error:</span> object 'fit' not found</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> ==================================================</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> Model optimization</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> Number of studies : 23 </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> time              : 24 </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> Optimizer         : 1 </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> * 1 indicates converged</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> ==================================================</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> SAUC Estimates</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> -------------------------------------------</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> Marginal p    SAUC      SE   CI.low   CI.up</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> -------------------------------------------</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> p = 1        0.713   0.040    0.628   0.785</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> ==================================================</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> Parameter Estimates (SE)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> ----------------------------------------------------------------------------------------------------------</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> Marginal p           mu_se           mu_sp          tau_se          tau_sp              rho   beta   alpha</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> ----------------------------------------------------------------------------------------------------------</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> p = 1        1.063 (0.234)   0.249 (0.116)   0.911 (0.198)   0.520 (0.096)   -0.515 (0.259)      -       -</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> ==================================================</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> Model optimization</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> Number of studies : 23 </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> time              : 36 </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> Optimizer         : 1 </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> * 1 indicates converged</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> ==================================================</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> SAUC Estimates</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> -------------------------------------------</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> Marginal p    SAUC      SE   CI.low   CI.up</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> -------------------------------------------</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> p = 1        0.651   0.020    0.610   0.690</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> ==================================================</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> Parameter Estimates (SE)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> ----------------------------------------------------------------------------------------------------------</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> Marginal p           mu_se           mu_sp          tau_se          tau_sp              rho   beta   alpha</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> ----------------------------------------------------------------------------------------------------------</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> p = 1        0.673 (0.185)   0.284 (0.115)   0.656 (0.209)   0.512 (0.095)   -0.877 (0.161)      -       -</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> ==================================================</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> Model optimization</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> Number of studies : 21 </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> time              : 60 </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> Optimizer         : 1 </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> * 1 indicates converged</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> ==================================================</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> SAUC Estimates</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> -------------------------------------------</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> Marginal p    SAUC      SE   CI.low   CI.up</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> -------------------------------------------</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> p = 1        0.647   0.018    0.610   0.682</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> ==================================================</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> Parameter Estimates (SE)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> ----------------------------------------------------------------------------------------------------------</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> Marginal p           mu_se           mu_sp          tau_se          tau_sp              rho   beta   alpha</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> ----------------------------------------------------------------------------------------------------------</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> p = 1        0.532 (0.133)   0.353 (0.135)   0.430 (0.153)   0.577 (0.110)   -0.928 (0.124)      -       -</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> </span>
 <span class="r-in"><span><span class="fu"><a href="https://rdrr.io/r/graphics/plot.default.html" class="external-link">plot</a></span><span class="op">(</span><span class="va">fit</span><span class="op">)</span></span></span>
-<span class="r-err co"><span class="r-pr">#&gt;</span> <span class="error">Error:</span> object 'fit' not found</span>
+<span class="r-wrn co"><span class="r-pr">#&gt;</span> <span class="warning">Warning: </span>The values of p are not found; the curves are numbered instead.</span>
+<span class="r-plt img"><img src="tsroc-1.png" alt="" width="700" height="433"></span>
 <span class="r-in"><span></span></span>
 </code></pre></div>
     </div>

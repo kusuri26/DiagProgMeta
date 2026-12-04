@@ -173,11 +173,14 @@ Bivariate analysis of sensitivity and specificity produces informative summary m
 <span class="r-in"><span><span class="fu"><a href="https://rdrr.io/r/utils/data.html" class="external-link">data</a></span><span class="op">(</span><span class="va">IVD</span><span class="op">)</span></span></span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="va">fit</span> <span class="op">&lt;-</span> <span class="fu">sroc</span><span class="op">(</span>TP <span class="op">=</span> <span class="va">TP</span>, FN <span class="op">=</span> <span class="va">FN</span>, FP <span class="op">=</span> <span class="va">FP</span>, TN <span class="op">=</span> <span class="va">TN</span>, data <span class="op">=</span> <span class="va">IVD</span><span class="op">)</span></span></span>
-<span class="r-err co"><span class="r-pr">#&gt;</span> <span class="error">Error in sroc(TP = TP, FN = FN, FP = FP, TN = TN, data = IVD):</span> could not find function "sroc"</span>
 <span class="r-in"><span><span class="va">fit</span><span class="op">$</span><span class="va">par.all</span></span></span>
-<span class="r-err co"><span class="r-pr">#&gt;</span> <span class="error">Error:</span> object 'fit' not found</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>        mu1        mu2     tau1^2     tau2^2      tau12       sauc       sens </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>  1.4839917  1.8236493  0.3569361  0.6825891 -0.2094967  0.8735863  0.8151747 </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>       spec </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>  0.8610034 </span>
 <span class="r-in"><span><span class="va">fit</span><span class="op">$</span><span class="va">sauc.ci</span></span></span>
-<span class="r-err co"><span class="r-pr">#&gt;</span> <span class="error">Error:</span> object 'fit' not found</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>      sauc   sauc.lb   sauc.ub </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 0.8735863 0.8057723 0.9200719 </span>
 <span class="r-in"><span></span></span>
 </code></pre></div>
     </div>
