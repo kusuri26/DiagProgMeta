@@ -4,10 +4,9 @@
 
 - [`CD64`](reference/CD64.md) : Meta-analysis of diagnostic studies:
   CD64 data
-- [`DiagProgMeta-package`](reference/DiagProgMeta-package.md) :
-  Meta-Analysis of Diagnostic and Prognostic Studies with Sensitivity
-  Analysis for Publication Bias on the SROC and Time-Dependent SROC
-  Curves
+- [`DiagProgMeta`](reference/DiagProgMeta-package.md)
+  [`DiagProgMeta-package`](reference/DiagProgMeta-package.md) :
+  Diagnostic and Prognostic Meta-Analysis with Sensitivity Analysis
 - [`hattori.tsroc()`](reference/hattori.tsroc.md) : Bivariate
   random-effects model (Hattori's model) estimating the time-dependent
   SROC curve without publication bias

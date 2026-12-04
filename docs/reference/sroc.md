@@ -144,12 +144,9 @@ Epidemiology*, 58(10), 982–990.
 data(IVD)
 
 fit <- sroc(TP = TP, FN = FN, FP = FP, TN = TN, data = IVD)
+#> Error in sroc(TP = TP, FN = FN, FP = FP, TN = TN, data = IVD): could not find function "sroc"
 fit$par.all
-#>        mu1        mu2     tau1^2     tau2^2      tau12       sauc       sens 
-#>  1.4839917  1.8236493  0.3569361  0.6825891 -0.2094967  0.8735863  0.8151747 
-#>       spec 
-#>  0.8610034 
+#> Error: object 'fit' not found
 fit$sauc.ci
-#>      sauc   sauc.lb   sauc.ub 
-#> 0.8735863 0.8057723 0.9200719 
+#> Error: object 'fit' not found
 ```

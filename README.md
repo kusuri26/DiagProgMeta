@@ -29,6 +29,19 @@
 
 <!-- README.md is generated from README.Rmd. Please edit README.Rmd, then run devtools::build_readme(). -->
 
+<!-- badges: start -->
+
+<!-- [![R-CMD-check](https://github.com/mephas/tteICE/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/mephas/tteICE/actions/workflows/R-CMD-check.yaml) -->
+
+[![CRAN
+status](https://www.r-pkg.org/badges/version/tteICE)](https://cran.r-project.org/package=tteICE)
+[![CRAN downloads
+total](https://cranlogs.r-pkg.org/badges/grand-total/tteICE)](https://cran.r-project.org/package=tteICE)
+[![CRAN downloads last
+month](https://cranlogs.r-pkg.org/badges/last-month/tteICE)](https://cran.r-project.org/package=tteICE)
+
+<!-- badges: end -->
+
 # DiagProgMeta
 
 **Diagnostic and Prognostic Meta-Analysis with Sensitivity Analysis**
